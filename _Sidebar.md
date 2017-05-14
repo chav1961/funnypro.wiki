@@ -1,0 +1,1 @@
+(c) 2017 Alexander V. Chernomyrdin aka chav1961. Funny Prolog interpreter
