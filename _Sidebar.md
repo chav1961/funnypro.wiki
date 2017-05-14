@@ -1,1 +1,1 @@
-(c) 2017 Alexander V. Chernomyrdin aka chav1961. Funny Prolog interpreter
+[Home](https://github.com/chav1961/funnypro/wiki)
