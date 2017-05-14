@@ -1,6 +1,6 @@
 # Funny Prolog interpreter
 
-Funny Prolog interpreter can be used an a new scriping language inside the Java VM. It was designed especially to yuse with the **javax.script** Java package functionality. To avoid duplicaition of the JavaDoc, this page contains only Funny Prolog Virtual Machine (**FProVM**) finctionality.
+Funny Prolog interpreter can be used an a new scriping language inside the Java VM. It was designed especially to use with the **javax.script** Java package functionality. To avoid duplication of the JavaDoc, this page contains only Funny Prolog Virtual Machine (**FProVM**) functionality description.
 
 ## FProVM components
 
