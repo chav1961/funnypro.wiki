@@ -2,6 +2,11 @@
 
 Funny Prolog interpreter can be used an a new scriping language inside the Java VM. It was designed especially to use with the **javax.script** Java package functionality. To avoid duplication of the JavaDoc, this page contains only Funny Prolog Virtual Machine (**FProVM**) functionality description.
 
+Content of teh page is:
+
+* [FProVM components](https://github.com/chav1961/funnypro/wiki#fprovm-components)
+* [Built-in predicates and operators](https://github.com/chav1961/funnypro/wiki#built-in-predicates-and-operators)
+
 ## FProVM components
 
 FProVM consists of:
@@ -39,7 +44,72 @@ A special class for quick parsing Prolog sentences to it's internal form and con
 
 Resolution machine is aslo an external plugin. This plugin implements most of basic functionality of the resolution machine and supports a set of built-in predicates and operatiors in the Prolog database.
 
+## Built-in predicates and operators
 
+The complete list of build-in operators at the current release:
 
+* :-op(1200,xfx,:-).
+* :-op(1200,fx,:-).
+* :-op(1200,fx,?-).
+* :-op(1100,xfy,;).
+* :-op(1100,xfx,|).
+* :-op(1050,xfy,->).
+* :-op(1000,xfy,,).
+* :-op(900,fy,not).
+* :-op(900,fy,\+).
+* :-op(700,xfx,=).
+* :-op(700,xfx,\=).
+* :-op(700,xfx,==).
+* :-op(700,xfx,\==
+* :-op(700,xfx,=..).
+* :-op(700,xfx,is).
+* :-op(700,xfx,=:=).
+* :-op(700,xfx,=\=).
+* :-op(700,xfx,<).
+* :-op(700,xfx,=<).
+* :-op(700,xfx,>).
+* :-op(700,xfx,>=).
+* :-op(700,xfx,@<).
+* :-op(700,xfx,@<=).
+* :-op(700,xfx,@>).
+* :-op(700,xfx,@>=).
+* :-op(500,yfx,+).
+* :-op(500,yfx,-).
+* :-op(400,yfx,*).
+* :-op(400,yfx,/).
+* :-op(400,yfx,//).
+* :-op(400,yfx,mod).
+* :-op(200,xfx,**).
+* :-op(200,xfy,^).
+* :-op(200,fy,-).
 
+The complete list of build-in predicates at the current release:
+
+* trace.
+* notrace.
+* spy.
+* !.
+* fail.
+* true.
+* repeat.
+* asserta(?).
+* assertz(?).
+* assert(?).
+* retract(?).
+* call(?).
+* var(?).
+* nonvar(?).
+* atom(?).
+* integer(?).
+* float(?).
+* number(?).
+* atomic(?).
+* compound(?).
+* functor(?,?,?).
+* arg(?,?,?).
+* name(?,?).
+* bagof(?,?,?).
+* setof(?,?,?).
+* findall(?,?,?).
+* memberOf(?,?).
 
