@@ -46,7 +46,7 @@ Resolution machine is aslo an external plugin. This plugin implements most of ba
 
 ## Built-in predicates and operators
 
-The complete list of build-in operators at the current release:
+The complete list of built-in operators at the current release:
 
 * :-op(1200,xfx,:-).
 * :-op(1200,fx,:-).
@@ -83,7 +83,7 @@ The complete list of build-in operators at the current release:
 * :-op(200,xfy,^).
 * :-op(200,fy,-).
 
-The complete list of build-in predicates at the current release:
+The complete list of built-in predicates at the current release:
 
 * trace.
 * notrace.
